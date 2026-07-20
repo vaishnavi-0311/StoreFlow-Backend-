@@ -3,6 +3,9 @@ const dotenv = require("dotenv");
 const connectDB = require("./config/db");
 const cors = require("cors");
 
+const dns = require("dns");
+dns.setServers(["8.8.8.8", "8.8.4.4"]);
+
 dotenv.config();
 connectDB();  
 
@@ -54,8 +57,6 @@ app.use("/api/customers",customerRoutes);
 app.use("/api/sales",saleRoutes);
 app.use("/api/dashboard", DashboardRoutes);
 app.use("/api/reports", reportRoutes);
-
-
 
 
 //TESTING ROUTE
