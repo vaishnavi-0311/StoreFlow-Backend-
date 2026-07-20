@@ -2,7 +2,7 @@ const express = require("express");
 
 const router = express.Router();
 
-const {getDashboardStats,getLowStockProducts, getRecentSales, getTopProducts,getMonthlySales, getMonthlyRevenue } = require("../controllers/dashboardController");
+const {getDashboardStats,getLowStockProducts, getRecentSales, getTopProducts,getMonthlySales, getMonthlyRevenue } = require("../controllers/DashboardController");
 
 const protect = require("../middleware/authMiddleware");
 
